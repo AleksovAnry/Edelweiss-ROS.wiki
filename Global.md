@@ -17,6 +17,7 @@
 	:global ifDis;
 	:global ifRun;
 	:global flDel;
+	:global mkDir;
 	:global flCre;
 
 # Часто используемые переменные
